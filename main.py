@@ -4,8 +4,8 @@
 # cannot claim as its own.
 
 ENTRY = (
-    "I bit the inside of my cheek yesterday, and now I keep biting the "
-    "same spot because it sticks out — my mouth is bullying itself."
+    "My nose bled through my wedding photos, and I kept smiling for the "
+    "album like a man being politely murdered."
 )
 
 
